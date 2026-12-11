@@ -1,0 +1,22 @@
+# BitLife Unblocked
+
+> BitLife Unblocked is an unofficial fan site that lets visitors play the BitLife life simulator in a web browser, alongside a full walkthrough, life-stage guide, career and money tips, ribbon challenges, and FAQ. No download or sign-up is required. This site is not affiliated with or endorsed by the game's developer.
+
+## Main pages
+
+- [Home](https://bitlifeweb.github.io/): Overview of BitLife Unblocked, why players enjoy the life simulator, a step-by-step walkthrough, life stages from childhood to later life, careers and money strategy, tips, ribbons and challenges, and a frequently asked questions section.
+- [Play BitLife](https://bitlifeweb.github.io/play): The in-browser game page where visitors press Start BitLife to begin a life. Runs on desktop, tablet and phone with no install and no account.
+
+## Legal and policy pages
+
+- [DMCA Notice & Takedown Policy](https://bitlifeweb.github.io/dmca): How to submit a copyright infringement notice or counter-notification, where to send it, and the site's repeat-infringer policy.
+- [Privacy Policy](https://bitlifeweb.github.io/privacy): What technical data is collected, how cookies and local storage are used, third-party embed and analytics practices, children's privacy, and visitor choices.
+- [Terms of Service](https://bitlifeweb.github.io/terms): Rules for acceptable use, third-party content disclaimers, intellectual property notes, warranty disclaimer, and limitation of liability.
+
+## Optional
+
+- [Walkthrough](https://bitlifeweb.github.io/#guide): A seven-step guide for a first life, from creating a character and aging up to answering events and chasing ribbons.
+- [Tips and strategies](https://bitlifeweb.github.io/#tips): Six practical habits covering studying, health, saving, staying out of trouble, relationships and goal-setting.
+- [Life stages](https://bitlifeweb.github.io/#stages): What to focus on at each age band, from childhood through later life.
+- [Ribbons and challenges](https://bitlifeweb.github.io/#ribbons): Suggested goals such as long life, wealth, scholarship, family, fame and health.
+- [FAQ](https://bitlifeweb.github.io/#faq): Answers about cost, installation, saving progress, better grades and jobs, and the site's unofficial status.
