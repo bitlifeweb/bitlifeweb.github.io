@@ -6,7 +6,7 @@
     '<button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>' +
     '<nav class="nav" id="nav" aria-label="Main">' +
     links.map(function (l) { return '<a href="' + l[0] + '"' + (l[0] === p ? ' class="on"' : '') + '>' + l[1] + '</a>'; }).join("") +
-    '<a class="btn" href="/play.html">Play Now</a></nav></div></header>';
+    '<a class="btn" href="/play">Play Now</a></nav></div></header>';
   var host = document.getElementById("site-header");
   if (!host) return;
   host.innerHTML = html;
